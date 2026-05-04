@@ -1,0 +1,17 @@
+.main-layout {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  padding: 20px;
+}
+
+.game-section {
+  flex: 2;
+  max-width: 800px;
+}
+
+.rank-section {
+  flex: 1;
+  max-width: 300px;
+}
